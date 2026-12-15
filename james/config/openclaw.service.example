@@ -1,0 +1,27 @@
+[Unit]
+Description=OpenClaw (James) — Personal AI Assistant
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=openclaw
+Group=openclaw
+WorkingDirectory=/home/openclaw
+Environment=HOME=/home/openclaw
+Environment=OPENCLAW_STATE_DIR=/home/openclaw/.openclaw
+Environment=AWS_DEFAULT_REGION=eu-west-1
+Environment=AWS_REGION=eu-west-1
+Environment=AWS_SHARED_CREDENTIALS_FILE=/home/openclaw/.aws/credentials
+EnvironmentFile=/home/openclaw/.openclaw/service-env/openclaw.env
+Environment=NODE_EXTRA_CA_CERTS=/etc/ssl/certs/ca-certificates.crt
+Environment=OPENCLAW_GATEWAY_PORT=18789
+ExecStart=/usr/local/bin/openclaw gateway
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=openclaw
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,73 @@
+{
+  "captured_at": "2026-09-24T10:54:03.812931+00:00",
+  "versions": {
+    "node": "v22.23.2",
+    "npm": "10.9.8",
+    "chromium": "Chromium 152.0.7977.75 built on Ubuntu 22.04.5 LTS"
+  },
+  "openclaw_version": "2026.5.7",
+  "openclaw_repository": {
+    "type": "git",
+    "url": "git+https://github.com/openclaw/openclaw.git"
+  },
+  "node_requirement": {
+    "node": ">=22.14.0"
+  },
+  "runtime_aws_principal": "arn:aws:iam::077590795309:user/vincent",
+  "workspace": "/home/openclaw/.openclaw/workspace",
+  "state_dir": "/home/openclaw/.openclaw",
+  "package_dir": "/usr/local/lib/node_modules/openclaw",
+  "service": "openclaw.service",
+  "swap_bytes": 2147483648,
+  "upstream_comparison": {
+    "upstream_integrity": "sha512-hjvpgconK20YltQPrzDY6cehjM8ijQyZnLKhqLBTngiFEPum9gmXwCDsrisPEXVRFtzuMhap+w6zSEmSQ1047Q==",
+    "upstream_tarball": "https://registry.npmjs.org/openclaw/-/openclaw-2026.5.7.tgz",
+    "compared_files": 9708,
+    "modified": [],
+    "extra": [],
+    "missing_file_count": 684,
+    "missing_by_extension": {
+      "": 1,
+      ".md": 681,
+      ".patch": 2
+    }
+  },
+  "openclaw_cli_build": "eeef486",
+  "dependency_versions": {
+    "sqlite-vec": "0.1.9",
+    "sqlite-vec-linux-x64": "0.1.9"
+  },
+  "apt_packages": {
+    "nodejs": "22.23.2-1nodesource1",
+    "chromium": "152.0.7977.75-1xtradeb1.2204.1"
+  },
+  "checks": {
+    "service_active": true,
+    "config_valid": true,
+    "health_top_level_ok": true,
+    "telegram": {
+      "running": false,
+      "connected": false,
+      "lastError": "channel stop timed out after 5000ms",
+      "mode": "polling"
+    },
+    "model_recall_test_run": false,
+    "config_template_validated_on_installed_openclaw": true,
+    "terraform_version": "1.15.3",
+    "terraform_provider_version": "6.37.0",
+    "default_plan": {
+      "imports": 3,
+      "add": 0,
+      "change": 0,
+      "destroy": 0
+    },
+    "firewall_opt_in_plan": {
+      "imports": 3,
+      "add": 1,
+      "change": 0,
+      "destroy": 0,
+      "rules_match_live_inventory": true
+    },
+    "terraform_apply_performed": false
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "retired_at_utc": "2026-12-15T07:40:48.389529+00:00",
+  "account": "077590795309",
+  "region": "eu-west-1",
+  "instance": "openclaw-james",
+  "instance_arn": "arn:aws:lightsail:eu-west-1:077590795309:Instance/4f929bba-4d2a-4dc0-a7b0-59780e387696",
+  "static_ip": "openclaw-james-ip",
+  "ssh_key": "openclaw-james-ssh",
+  "backup_directory": "james/private/backups/20261215T073739Z",
+  "encrypted_backup_sha256": "2a6de7866c9257c87d1b978fdc92086663fe6fc315bf55a0845bb6a8043820c4",
+  "encrypted_backup_bytes": 910962117,
+  "backup_verification": {
+    "authenticated_decryption": true,
+    "tar_read_complete": true,
+    "regular_files_restored": 11749,
+    "uncompressed_file_bytes": 2132895257,
+    "required_paths_present": true,
+    "openclaw_config_parsed": true,
+    "sqlite_integrity_checks_passed": 24,
+    "sqlite_failures": 0
+  },
+  "runtime": {
+    "openclaw_version": "2026.5.7",
+    "openclaw_uid": 1001,
+    "openclaw_gid": 1001,
+    "os": "Ubuntu 22.04.5 LTS",
+    "node_version": "v22.23.2",
+    "chromium_version": "Chromium 152.0.7977.75 built on Ubuntu 22.04.5 LTS",
+    "service_state": "inactive"
+  },
+  "operations": [
+    {
+      "id": "b3f51ae3-2421-4928-9add-be3555cae974",
+      "resourceName": "openclaw-james-ip",
+      "operationType": "DetachStaticIp",
+      "status": "Succeeded"
+    },
+    {
+      "id": "c8d64446-6f78-483c-bf61-a343780f69e4",
+      "resourceName": "openclaw-james",
+      "operationType": "DetachStaticIp",
+      "status": "Succeeded"
+    },
+    {
+      "id": "f618ca57-10bb-4953-b524-f69dee36da9c",
+      "resourceName": "openclaw-james",
+      "operationType": "DeleteInstance",
+      "status": "Succeeded"
+    },
+    {
+      "id": "e45510e3-585f-4383-8237-0a5e9491523d",
+      "resourceName": "openclaw-james-ip",
+      "operationType": "ReleaseStaticIp",
+      "status": "Succeeded"
+    }
+  ],
+  "verification": {
+    "instance_absent": true,
+    "static_ip_absent": true,
+    "ssh_key_absent": true,
+    "instance_snapshots_absent": true
+  },
+  "status": "retired",
+  "availability_automation": "deleted"
+}

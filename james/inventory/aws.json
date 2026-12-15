@@ -1,0 +1,100 @@
+{
+  "captured_at": "2026-09-24T10:55:33.901484+00:00",
+  "profile": "vincent",
+  "account": "077590795309",
+  "instance": {
+    "name": "openclaw-james",
+    "arn": "arn:aws:lightsail:eu-west-1:077590795309:Instance/4f929bba-4d2a-4dc0-a7b0-59780e387696",
+    "createdAt": "2026-08-31T15:17:15.578000+02:00",
+    "location": {
+      "availabilityZone": "eu-west-1a",
+      "regionName": "eu-west-1"
+    },
+    "blueprintId": "ubuntu_22_04",
+    "bundleId": "micro_3_0",
+    "state": {
+      "code": 16,
+      "name": "running"
+    },
+    "publicIpAddress": "3.248.98.174",
+    "privateIpAddress": "172.26.14.227",
+    "ipAddressType": "dualstack",
+    "ipv6Addresses": ["2a05:d018:1359:9900:10d0:2a5e:b629:aa3f"],
+    "isStaticIp": true,
+    "username": "ubuntu",
+    "sshKeyName": "openclaw-james-ssh",
+    "hardware": {
+      "cpuCount": 2,
+      "disks": [
+        {
+          "createdAt": "2026-08-31T15:17:15.578000+02:00",
+          "sizeInGb": 40,
+          "isSystemDisk": true,
+          "iops": 120,
+          "path": "/dev/sda1",
+          "attachedTo": "openclaw-james",
+          "attachmentState": "attached"
+        }
+      ],
+      "ramSizeInGb": 1.0
+    },
+    "networking": {
+      "monthlyTransfer": {
+        "gbPerMonthAllocated": 2048
+      },
+      "ports": [
+        {
+          "fromPort": 22,
+          "toPort": 22,
+          "protocol": "tcp",
+          "accessFrom": "Anywhere (0.0.0.0/0 and ::/0)",
+          "accessType": "public",
+          "commonName": "",
+          "accessDirection": "inbound",
+          "cidrs": ["0.0.0.0/0"],
+          "ipv6Cidrs": ["::/0"],
+          "cidrListAliases": []
+        },
+        {
+          "fromPort": 18789,
+          "toPort": 18789,
+          "protocol": "tcp",
+          "accessFrom": "Anywhere (0.0.0.0/0 and ::/0)",
+          "accessType": "public",
+          "commonName": "",
+          "accessDirection": "inbound",
+          "cidrs": ["0.0.0.0/0"],
+          "ipv6Cidrs": ["::/0"],
+          "cidrListAliases": []
+        }
+      ]
+    },
+    "tags": [],
+    "addOns": null
+  },
+  "static_ips": [
+    {
+      "name": "openclaw-james-ip",
+      "arn": "arn:aws:lightsail:eu-west-1:077590795309:StaticIp/563bfd83-6075-4adb-a5ea-a000afff424a",
+      "supportCode": "735871860528/3.248.98.174",
+      "createdAt": "2026-08-31T15:18:07.708000+02:00",
+      "location": {
+        "availabilityZone": "all",
+        "regionName": "eu-west-1"
+      },
+      "resourceType": "StaticIp",
+      "ipAddress": "3.248.98.174",
+      "attachedTo": "openclaw-james",
+      "isAttached": true
+    }
+  ],
+  "automatic_snapshots": [],
+  "manual_snapshots": [],
+  "dependencies": {
+    "existing_ssh_key_pair": "openclaw-james-ssh",
+    "runtime_aws_principal": "arn:aws:iam::077590795309:user/vincent",
+    "shared_iam_user_managed_here": false,
+    "attached_policy_names": ["AdministratorAccess"],
+    "inline_policy_names": ["bedrock-allow-all"]
+  }
+}

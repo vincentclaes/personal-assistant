@@ -1,4 +1,17 @@
-# Personal Assistant
+# Personal Assistant / James
+
+James's OpenClaw server was **retired from AWS on 2026-12-15**. Its verified,
+encrypted backup is local and excluded from Git; see the
+[backup and restore guide](james/BACKUP-RESTORE.md). Start with
+[James's recovered project](james/README.md) for configuration, workspace files,
+runtime provenance, infrastructure definitions, and recovery instructions. This was
+recovered from `openclaw-james` on 2026-09-24 using AWS profile `vincent`.
+
+The Python application and ECS Terraform below are the **legacy assistant**.
+They are retained for reference and do not deploy the current James instance.
+James's infrastructure has a separate root at `james/infra/`.
+
+## Legacy Python assistant
 
 A Python-based personal assistant with Telegram bot integration and automated scheduling capabilities.
 

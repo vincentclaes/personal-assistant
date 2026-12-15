@@ -1,0 +1,10 @@
+[Unit]
+Description=Check James network state every minute
+
+[Timer]
+OnBootSec=60
+OnUnitInactiveSec=60
+AccuracySec=5
+
+[Install]
+WantedBy=timers.target
