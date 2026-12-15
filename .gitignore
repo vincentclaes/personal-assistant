@@ -16,3 +16,15 @@ wheels/
 *.json
 terraform.tfvars
 .terraform/
+
+# Local infrastructure state, plans, and recovered private runtime data
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.pem
+*.key
+.env.*
+!.env.example
+james/private/
+james/.work/
+!james/inventory/*.json

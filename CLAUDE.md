@@ -1,5 +1,12 @@
 # CLAUDE.md - Development Guide for Personal Assistant
 
+## Current James project
+
+Read `AGENTS.md` and `james/README.md` first. James was retired from Lightsail
+on 2026-12-15. `james/` holds the recovered configuration, infrastructure and
+backup restore guide. The Python/ECS guidance below applies only to the legacy code.
+Never use the legacy `terraform/` root to manage James.
+
 This guide helps AI assistants (like Claude) work effectively on this personal assistant project.
 
 ## Project Overview

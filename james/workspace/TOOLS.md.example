@@ -1,0 +1,20 @@
+# TOOLS.md - Local Notes (example)
+
+Keep account details, personal schedules and tool credentials in the private
+runtime workspace. The original notes are preserved in the encrypted backup.
+
+## Booking integration
+
+- Site: configure privately.
+- Preferred sessions and reminder times: configure privately.
+- Credentials: use a protected credential store available on the host.
+- Ask the owner for confirmation before making a booking.
+- Verify the booking in the site's reservations list after confirmation.
+
+## Calendar integration
+
+- Configure the owner's calendar privately.
+- Verify the actual host's email and calendar access before relying on it.
+
+The former macOS Keychain setup does not establish that these integrations
+work on a replacement Linux host.

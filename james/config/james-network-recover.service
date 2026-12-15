@@ -1,0 +1,8 @@
+[Unit]
+Description=Recover James networking after a failed route update
+After=systemd-networkd.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/james-network-recover
+TimeoutStartSec=30

@@ -1,0 +1,12 @@
+#!/usr/bin/python3
+"""Retry James's network configuration only after networkd marks it failed."""
+import json
+import subprocess
+
+status = json.loads(subprocess.check_output(
+    ["/usr/bin/networkctl", "--json=short", "status", "ens5"], text=True,
+))
+# shortcut: retry failed links; remove after a verified networkd fix.
+if status["SetupState"] == "failed":
+    print("ens5 failed; retrying network configuration", flush=True)
+    subprocess.run(["/usr/bin/networkctl", "reconfigure", "ens5"], check=True)
